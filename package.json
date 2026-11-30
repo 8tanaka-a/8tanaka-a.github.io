@@ -17,7 +17,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "astro": "^7.4.7",
+    "astro": "^7.4.13",
     "gsap": "^3.15.1"
   },
   "devDependencies": {
