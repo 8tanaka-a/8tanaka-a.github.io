@@ -110,6 +110,7 @@ pnpm install --frozen-lockfile && pnpm lint && pnpm build  # 動作確認
 - 上げるときは `.node-version` と `package.json` の `engines.node` (下限) を合わせて書き換え、`pnpm install --frozen-lockfile && pnpm lint && pnpm build` で確認する
 - LTS のみを使う。EOL は [nodejs/Release](https://github.com/nodejs/Release) で確認する
 - ローカルの nodebrew は `.node-version` を読まないので、`nodebrew use v<メジャー>` で手動で合わせる
+- Node 25 以降は corepack が同梱されない。手元で切り替えたら `npm install -g corepack && corepack enable` で入れる
 
 ## Components
 
