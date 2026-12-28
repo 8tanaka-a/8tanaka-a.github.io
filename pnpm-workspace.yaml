@@ -1,3 +1,8 @@
 # esbuild のビルドスクリプト実行を許可する
 allowBuilds:
   esbuild: true
+
+overrides:
+  # svgo が css-select ^7 / css-what ^8.1 を使う版を出したら消す（svg/svgo#2357）
+  'svgo>css-select': ^7.0.0
+  'svgo>css-what': ^8.1.0
